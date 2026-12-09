@@ -31,9 +31,9 @@ Based on the model's results, I recommended a forward contract to provide predic
 
 #### Project Deliverables
 
-- [Stage 1 — Executive Brief](docs/briefs/)
-- [Stage 2 — Technical Specification](capabilities/)
-- [Stage 3 — Excel Hedging Model](models/)
+- [Stage 1 — Executive Brief](docs/briefs/2026-10-29-surgical-robotics-hedge-brief.md)
+- [Stage 2 — Technical Specification](capabilities/fx-hedging/spec.md)
+- [Stage 3 — Excel Hedging Model](capabilities/fx-hedging/model.xlsx)
 - [Stage 4 — Market Data Memo](data/2026-11-18-surgical-robotics-market-data-memo.md)
 - [Stage 5 — Validation Analysis](analysis/2026-12-09-surgical-robotics-validation-analysis.md)
 - [Stage 5 — CFO Decision Memo](docs/decisions/2026-12-09-surgical-robotics-hedge-decision-memo.md)
