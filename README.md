@@ -1,29 +1,16 @@
 
-# Documentation
+# Brayden Chang-Kanoa
 
-This directory contains project briefs, decision memos, and supporting documentation for my accounting and finance portfolio.
+## About Me
 
-## FX Hedging Project — Surgical Robotics
+I am an Accounting and Finance student at the University of Hawaiʻi at Mānoa with an interest in applying accounting, financial analysis, and data analytics to real-world business decisions. After graduation, I plan to pursue my CPA license and continue developing my accounting experience with the long-term goal of owning my own business.
 
-This project evaluates foreign exchange hedging strategies for a U.S. surgical robotics manufacturer expecting to receive €9,400,000 in 365 days.
+During the summer, I had the opportunity to intern at Finance Factors, which gave me my first experience working in a professional business environment. Throughout my internship, I worked on several projects that involved analyzing thousands of loans and identifying trends in the data to develop recommendations for the company's future. Additionally, I developed a ten-year profitability model to evaluate potential opportunities for underutilized commercial real estate owned by the company. I then presented both projects during a quarterly meeting to the CEO and Board of Directors. This experience helped me develop a much better understanding of the importance of analyzing financial data and using the results to recommend solutions that can improve a company's performance.
 
-### Stage 1 — Executive Brief
+My international experiences have also played an important role in both my personal and professional development. I had the opportunity to study abroad at Rikkyo University in Japan, where I experienced living independently in an unfamiliar environment without being able to speak the language fluently. When I first arrived in Japan, my Japanese language skills were very limited, but through my efforts in the classroom and building friendships with Japanese students, I developed what I would now consider bilingual proficiency. Since returning from my study abroad experience, these language skills have helped me succeed in my current position as a restaurant server in a Japanese restaurant. Overall, this experience taught me the importance of stepping outside my comfort zone, adapting to unfamiliar situations, and developing skills that I can carry into both my personal life and future professional career.
 
-The executive brief introduces the foreign currency exposure, evaluates potential hedging approaches, and establishes the initial project objectives.
+AI Disclosure: I used ChatGPT to assist with grammar, clarity, and organization.
 
-- [Executive Brief](briefs/2026-10-29-surgical-robotics-hedge-brief.md)
+## Portfolio
 
-### Stage 5 — CFO Decision Memo
-
-The final decision memo presents the validated hedge outcomes, sensitivity analysis, and recommendation for managing the foreign currency receivable.
-
-The analysis recommends the forward hedge, subject to confirming the assigned forward quote with the bank.
-
-- [CFO Decision Memo](decisions/2026-12-09-surgical-robotics-hedge-decision-memo.md)
-
-## Related Project Files
-
-- [Technical Specification](../capabilities/fx-hedging/spec.md)
-- [Excel Hedging Model](../capabilities/fx-hedging/model.xlsx)
-- [Market Data Memo](../data/2026-11-18-surgical-robotics-market-data-memo.md)
-- [Validation Analysis](../analysis/2026-12-09-surgical-robotics-validation-analysis.md)
+This portfolio contains projects and work demonstrating my experience in accounting, finance, data analytics, and business.
